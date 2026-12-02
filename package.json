@@ -1,0 +1,17 @@
+{
+  "name": "org-brain",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.22.0",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "pnpm --filter @org-brain/web dev",
+    "build": "pnpm --filter @org-brain/web build",
+    "start": "pnpm --filter @org-brain/web start",
+    "mcp": "node apps/mcp/src/index.ts",
+    "seed": "node packages/core/scripts/seed.ts",
+    "reindex": "node packages/core/scripts/reindex.ts",
+    "test": "node --test packages/core/test/*.test.ts",
+    "typecheck": "pnpm -r typecheck"
+  }
+}
