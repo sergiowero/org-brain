@@ -42,6 +42,21 @@ Luego, en cualquier sesión de Claude Code: *"¿quién sabe de pagos en Acme?"*,
 
 Tools: `search`, `define`, `who_knows`, `get_entry`, `list_entries`, `list_collections`, `list_tags`, `get_graph`, `create_entry`, `update_entry`, `link_entries`, `delete_entry`, `list_workspaces`, `create_workspace`, `set_default_workspace`, `create_collection`.
 
+### Skill `/brain-save`
+
+`skills/brain-save` resume la conversación actual y guarda lo aprendido en Org Brain (crea o actualiza entradas, enlaces y una nota de sesión). Acepta instrucciones opcionales:
+
+```text
+/brain-save
+/brain-save workspace Acme, solo personas y decisiones
+```
+
+Instalarla a nivel de usuario (enlace simbólico, así se actualiza con el repo):
+
+```bash
+ln -sfn "$(pwd)/skills/brain-save" ~/.claude/skills/brain-save
+```
+
 ## Modelo
 
 | Concepto | Qué es |
